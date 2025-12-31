@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/9kcRBfbY/service-1.webp",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co.com/JjGZhdDn/service-2.webp",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Pet Bed Installation",
+    "providerName": "WarmPaws Home",
+    "providerEmail": "contact@warmpaws.com",
+    "price": 45,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Setup of a safe, heated pet bed to keep your pet warm and cozy during winter nights.",
+    "image": "https://i.ibb.co.com/ZzsLvBTh/service-3.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Pet Nutrition Consultation",
+    "providerName": "HealthyPet Nutrition",
+    "providerEmail": "support@healthypet.com",
+    "price": 50,
+    "rating": 4.6,
+    "slotsAvailable": 2,
+    "description": "Personalized diet plans to boost your pet's energy and immunity during winter months.",
+    "image": "https://i.ibb.co.com/ZRq14L6L/service-5.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Snow-Proof Booties Fitting",
+    "providerName": "FrostyFeet Outfitters",
+    "providerEmail": "sales@frostyfeet.com",
+    "price": 20,
+    "rating": 4.5,
+    "slotsAvailable": 5,
+    "description": "Custom-fitted booties to protect your pet’s paws from snow, ice, and salt. Keep your pet active and healthy",
+    "image": "https://i.ibb.co.com/pBMGP5Rn/service-6.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Indoor Winter Exercise Sessions",
+    "providerName": "ActivePaws Gym",
+    "providerEmail": "info@activepaws.com",
+    "price": 35,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Fun indoor exercise classes to keep your pet active and healthy during cold weather.",
+    "image": "https://i.ibb.co.com/6jKMjx5/servies-4.jpg",
+    "category": "Exercise"
+  }
+]
